@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daftar Film Hollywood</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Daftar Film Hollywood</h1>
+        <input type="search" id="q" placeholder="Cari film... (contoh: Batman)">
+    </header>
+
+    <main>
+        <section>
+            <h2 class="visually-hidden">List Film</h2>
+            <div id="movie-list">Silakan cari film...</div>
+        </section>
+    </main>
+
+    <!-- Modal Detail -->
+    <div id="detail">
+        <div class="box">
+            <h2 id="d-title"></h2>
+            <p id="d-info"></p>
+            <p id="d-plot"></p>
+            <button id="close-btn">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
