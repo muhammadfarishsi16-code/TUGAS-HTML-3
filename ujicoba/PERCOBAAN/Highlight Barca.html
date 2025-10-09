@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highlight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+
+        header h1 {
+            color: #1e3a8a;
+            font-size: 28px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            color: #777;
+            margin: 0;
+            font-size: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 1px solid #41db23;
+            border-radius: 20px;
+            color: #1e3a8a;
+            font-weight: 500;
+            background: rgb(23, 207, 26);
+            transition: 0.2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #1e3a8a;
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            padding: 20px;
+        }
+
+        h2 {
+            font-size: 18px;
+            border-left: 4px solid #facc15;
+            padding-left: 8px;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        /* Bagian galeri tersusun ke samping */
+        .Highlight Barca {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding-bottom: 10px;
+        }
+
+        .Highlight Barca::-webkit-scrollbar {
+            height: 500px;
+        }
+
+        .Highlight Barca::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 500px;
+        }
+
+        .Highlight Barca::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        .card {
+            flex: 0 0 220px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        .card p {
+            margin: 8px 0;
+            padding: 0 10px 10px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        iframe {
+            width: 100%;
+            border-radius: 10px;
+            height: 300px;
+            border: none;
+        }
+    </style>
+    <header>
+        <h1>Video-Video Highlight Bola</h1>
+        <p>Karya Pertama: Website Bola</p>
+        <nav>
+            <a href="highlight madrid.html" class="active">Highlight Madrid</a><br /><br />
+            <a href="highlight psg.html">Highlight Paris Saint Germain (PSG)</a><br /><br />
+            <a href="highlight liverpool.html">Highlight Liverpool</a><br /><br />
+            <a href="highlight indo.html">Highlight Timnas Indonesia</a><br /><br />
+        </nav>
+    </header>
+    <div class="Highlight Barca">
+        <img src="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"
+            alt="">
+        <section>
+            <h2>Barcelona VS Tottenham Hostpur</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/0BnsSlgR2wc?si=8rxDFiMrj0hd7Ro5"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>barcelona VS Inter Milan</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/SN0fyVwwcVc?si=Ey1n885hUu6RIA4Y"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>Barcelona VS Raal Madrid</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/AlXgSXIpchc?si=0vWdQUOT-N8YAy3i"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>Barcelona VS Paris Saint Germain (PSG)</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/QTMIk_iiYZY?si=84UTxKZULa_cS9__"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>Barcelona VS Bayern Munchen</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/lu1HKmaN6OY?si=3G6D2fNz5Np96fel"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer card">
+        <a href="highlight madrid.html" class="btn">⬅ Kembali ke Highlight madrid</a><br /><br />
+    </footer>
+
+</body>
+
+</html>
