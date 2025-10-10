@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highlight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+
+        header h1 {
+            color: #1e3a8a;
+            font-size: 28px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            color: #777;
+            margin: 0;
+            font-size: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 1px solid #41db23;
+            border-radius: 20px;
+            color: #1e3a8a;
+            font-weight: 500;
+            background: rgb(23, 207, 26);
+            transition: 0.2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #1e3a8a;
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            padding: 20px;
+        }
+
+        h2 {
+            font-size: 18px;
+            border-left: 4px solid #facc15;
+            padding-left: 8px;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        /* Bagian galeri tersusun ke samping */
+        .Highlight Barca {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding-bottom: 10px;
+        }
+
+        .Highlight PSG::-webkit-scrollbar {
+            height: 500px;
+        }
+
+        .Highlight PSG::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 500px;
+        }
+
+        .Highlight Barca::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        .card {
+            flex: 0 0 220px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            align-items: center;
+            border-radius: 10px;
+        }
+
+        .card p {
+            margin: 8px 0;
+            padding: 0 10px 10px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        iframe {
+            width: 100%;
+            border-radius: 10px;
+            height: 300px;
+            border: none;
+        }
+    </style>
+    <header>
+        <h1>Video-Video Highlight Bola</h1>
+        <p>Karya Pertama: Website Bola</p>
+        <nav>
+            <a href="highlight madrid.html" class="active">Highlight Madrid</a><br /><br />
+            <a href="Highlight Barca.html">Highlight Barca</a><br /><br />
+            <a href="highlight psg.html">Highlight Paris Saint Germain (PSG)</a><br /><br />
+            <a href="highlight liverpool.html">Highlight Liverpool</a><br /><br />
+            <a href="highlight indo.html">Highlight Timnas Indonesia</a><br /><br />
+        </nav>
+    </header>
+    <div class="Highlight PSG">
+        <img src="images/pemain psg.jpg" alt="Foto Para Pemain PSG" width="70%">
+        <h3>Para Pemain PSG</h3>
+        <section>
+            <h2>PSG VS Inter milan</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/4FqiDFAxCB4?si=DYr5bAog1z8oMw66"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>PSG VS Stade Reims</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/SC3K0ufOWzc?si=FyeP6IlRPIjlGHa7"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>PSG VS Barcelona</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/hLidiKaKx9c?si=xxAbi_HOY48cXLtT"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>PSG VS Auxerre</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/zqVp3Fh7p44?si=eMKJAUHUGka4oElw"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>PSG VS AC Milan</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/6iEuSFQR0Gk?si=f8nqWRwB4X817SKV"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>PSG VS Wolfsburg (Woman)</h2>
+            <div class="card">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/IfsU2xi2Oxc?si=1Q8mdiN719C95uLY"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer card">
+        <a href="Highlight Barca.html" class="btn">⬅ Kembali ke Highlight Barca</a><br /><br />
+    </footer>
+
+</body>
+
+</html>
